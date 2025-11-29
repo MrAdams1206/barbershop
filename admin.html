@@ -47,6 +47,7 @@
                 <li><a href="#" class="nav-link active" data-section="dashboard">לוח בקרה</a></li>
                 <li><a href="#" class="nav-link" data-section="appointments">תורים</a></li>
                 <li><a href="#" class="nav-link" data-section="customers">לקוחות</a></li>
+                <li><a href="#" class="nav-link" data-section="vip-members">חברי VIP</a></li>
                 <li><a href="#" class="nav-link" data-section="reviews">המלצות</a></li>
                 <li><a href="#" class="nav-link" data-section="services">שירותים</a></li>
             </ul>
@@ -122,6 +123,21 @@
             <section id="customers" class="content-section">
                 <h2>ניהול לקוחות</h2>
                 <div id="customersList" class="data-table"></div>
+            </section>
+
+            <!-- VIP Members Section -->
+            <section id="vip-members" class="content-section">
+                <h2>ניהול חברי VIP</h2>
+                <div class="filters">
+                    <select id="filterPaymentStatus" class="filter-input">
+                        <option value="">כל הסטטוסים</option>
+                        <option value="pending">ממתין לתשלום</option>
+                        <option value="paid">שולם</option>
+                    </select>
+                    <button id="applyVipFilters" class="btn">סנן</button>
+                    <button id="clearVipFilters" class="btn btn-secondary">נקה</button>
+                </div>
+                <div id="vipMembersList" class="data-table"></div>
             </section>
 
             <!-- Reviews Section -->

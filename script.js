@@ -374,29 +374,38 @@ ${email ? `אימייל: ${email}` : ''}
             };
 
             try {
+                // Save VIP member to localStorage
+                const vipMembers = JSON.parse(localStorage.getItem('vipMembers') || '[]');
+                const newMember = {
+                    ...formData,
+                    id: Date.now(),
+                    paymentStatus: 'pending', // pending, paid
+                    membershipFee: 250,
+                    joinDate: new Date().toISOString()
+                };
+                vipMembers.push(newMember);
+                localStorage.setItem('vipMembers', JSON.stringify(vipMembers));
+
                 // Build WhatsApp message for VIP club registration
                 const message = `היי! אני רוצה להצטרף למועדון VIP ⭐
 
 📝 פרטי הרשמה:
-שם פרטי: ${formData.firstName}
-שם משפחה: ${formData.lastName}
+שם מלא: ${formData.firstName} ${formData.lastName}
 טלפון: ${formData.phone}
 אימייל: ${formData.email}
-תאריך לידה: ${formData.birthday}
-מין: ${formData.gender === 'male' ? 'זכר' : formData.gender === 'female' ? 'נקבה' : 'אחר'}
+תאריך לידה: ${formData.birthday || 'לא צוין'}
 ${formData.preferences ? `העדפות: ${formData.preferences}` : ''}
 
-עדכונים SMS: ${formData.smsUpdates ? 'כן' : 'לא'}
-עדכונים במייל: ${formData.emailUpdates ? 'כן' : 'לא'}
+💳 דמי הצטרפות: ₪250 (חד-פעמי)
 
-תודה!`;
+אשמח לקבל פרטי תשלום. תודה!`;
 
                 // Open WhatsApp with the message
                 const whatsappURL = `https://wa.me/972506777626?text=${encodeURIComponent(message)}`;
                 window.open(whatsappURL, '_blank');
 
                 // Show success message
-                clubFormMessage.textContent = 'פותח WhatsApp... שלח את ההודעה להצטרפות למועדון VIP!';
+                clubFormMessage.textContent = 'פותח WhatsApp... תקבל פרטי תשלום ואישור הצטרפות!';
                 clubFormMessage.style.color = '#4CAF50';
 
                 // Reset form

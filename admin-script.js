@@ -129,6 +129,9 @@ function loadSectionData(section) {
         case 'customers':
             loadCustomers();
             break;
+        case 'vip-members':
+            loadVipMembers();
+            break;
         case 'reviews':
             loadReviews();
             break;
@@ -185,7 +188,7 @@ function loadAppointments(filters = {}) {
                         <td>
                             <div class="action-buttons">
                                 <button class="btn-action btn-danger" onclick="deleteAppointment(${index})">מחק</button>
-                                <a href="https://wa.me/972${apt.phone.replace(/^0/, '')}?text=שלום ${apt.name}, תור שלך ב-${apt.date} בשעה ${apt.time}"
+                                <a href="https://wa.me/972${apt.phone.replace(/^0/, '')}?text=שלום ${apt.name}, זאת הודעת תזכורת, התור שלך בתאריך-${apt.date} בשעה ${apt.time}"
                                    target="_blank" class="btn-action btn-success">WhatsApp</a>
                             </div>
                         </td>
@@ -314,5 +317,111 @@ document.getElementById('clearFilters')?.addEventListener('click', () => {
     loadAppointments();
 });
 
+// Load VIP Members
+function loadVipMembers(filters = {}) {
+    let vipMembers = JSON.parse(localStorage.getItem('vipMembers') || '[]');
+    const container = document.getElementById('vipMembersList');
+
+    // Apply filters
+    if (filters.paymentStatus) {
+        vipMembers = vipMembers.filter(member => member.paymentStatus === filters.paymentStatus);
+    }
+
+    if (vipMembers.length === 0) {
+        container.innerHTML = '<div class="empty-state"><div class="empty-state-icon">⭐</div><p>אין חברי VIP להצגה</p></div>';
+        return;
+    }
+
+    // Sort by join date (newest first)
+    vipMembers.sort((a, b) => new Date(b.joinDate) - new Date(a.joinDate));
+
+    container.innerHTML = `
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>שם מלא</th>
+                    <th>טלפון</th>
+                    <th>אימייל</th>
+                    <th>תאריך הצטרפות</th>
+                    <th>דמי הצטרפות</th>
+                    <th>סטטוס תשלום</th>
+                    <th>פעולות</th>
+                </tr>
+            </thead>
+            <tbody>
+                ${vipMembers.map((member, index) => `
+                    <tr>
+                        <td>${member.firstName} ${member.lastName}</td>
+                        <td><a href="tel:${member.phone}">${member.phone}</a></td>
+                        <td>${member.email}</td>
+                        <td>${new Date(member.joinDate).toLocaleDateString('he-IL')}</td>
+                        <td>₪${member.membershipFee}</td>
+                        <td>
+                            <span class="status-badge ${member.paymentStatus === 'paid' ? 'status-confirmed' : 'status-pending'}">
+                                ${member.paymentStatus === 'paid' ? 'שולם' : 'ממתין לתשלום'}
+                            </span>
+                        </td>
+                        <td>
+                            <div class="action-buttons">
+                                ${member.paymentStatus === 'pending' ?
+                                    `<button class="btn-action btn-success" onclick="markAsPaid(${index})">סמן כשולם</button>` :
+                                    `<button class="btn-action btn-info" onclick="markAsPending(${index})">סמן כממתין</button>`
+                                }
+                                <a href="https://wa.me/972${member.phone.replace(/^0/, '')}?text=שלום ${member.firstName}, תודה על הצטרפותך למועדון VIP! נשמח לראותך בקרוב 🎉"
+                                   target="_blank" class="btn-action btn-success">WhatsApp</a>
+                                <button class="btn-action btn-danger" onclick="deleteVipMember(${index})">מחק</button>
+                            </div>
+                        </td>
+                    </tr>
+                `).join('')}
+            </tbody>
+        </table>
+    `;
+}
+
+// Mark VIP member as paid
+function markAsPaid(index) {
+    const vipMembers = JSON.parse(localStorage.getItem('vipMembers') || '[]');
+    vipMembers[index].paymentStatus = 'paid';
+    localStorage.setItem('vipMembers', JSON.stringify(vipMembers));
+    loadVipMembers();
+}
+
+// Mark VIP member as pending
+function markAsPending(index) {
+    const vipMembers = JSON.parse(localStorage.getItem('vipMembers') || '[]');
+    vipMembers[index].paymentStatus = 'pending';
+    localStorage.setItem('vipMembers', JSON.stringify(vipMembers));
+    loadVipMembers();
+}
+
+// Delete VIP member
+function deleteVipMember(index) {
+    if (confirm('האם אתה בטוח שברצונך למחוק חבר VIP זה?')) {
+        const vipMembers = JSON.parse(localStorage.getItem('vipMembers') || '[]');
+        vipMembers.splice(index, 1);
+        localStorage.setItem('vipMembers', JSON.stringify(vipMembers));
+        loadVipMembers();
+    }
+}
+
+// VIP Filters
+document.getElementById('applyVipFilters')?.addEventListener('click', () => {
+    const paymentStatus = document.getElementById('filterPaymentStatus').value;
+    const filters = {};
+
+    if (paymentStatus) filters.paymentStatus = paymentStatus;
+
+    loadVipMembers(filters);
+});
+
+document.getElementById('clearVipFilters')?.addEventListener('click', () => {
+    document.getElementById('filterPaymentStatus').value = '';
+    loadVipMembers();
+});
+
 // Make functions global for onclick handlers
 window.deleteAppointment = deleteAppointment;
+window.markAsPaid = markAsPaid;
+window.markAsPending = markAsPending;
+window.deleteVipMember = deleteVipMember;
