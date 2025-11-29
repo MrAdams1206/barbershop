@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharp Cuts - ניהול מערכת</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;700&family=Varela+Round&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin-styles.css">
+</head>
+<body>
+    <!-- Login Screen -->
+    <div id="loginScreen" class="login-screen">
+        <div class="login-container">
+            <h1>Sharp Cuts</h1>
+            <h2>כניסה למערכת ניהול</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <input type="text" id="username" placeholder="שם משתמש" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="password" placeholder="סיסמה" required>
+                </div>
+                <button type="submit" class="btn">התחבר</button>
+                <p id="loginError" class="error-message"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="adminDashboard" class="admin-dashboard" style="display: none;">
+        <!-- Header -->
+        <header class="admin-header">
+            <div class="header-content">
+                <h1>Sharp Cuts - ניהול</h1>
+                <div class="header-actions">
+                    <span id="adminUsername"></span>
+                    <button id="logoutBtn" class="btn-logout">התנתק</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-section="dashboard">לוח בקרה</a></li>
+                <li><a href="#" class="nav-link" data-section="appointments">תורים</a></li>
+                <li><a href="#" class="nav-link" data-section="customers">לקוחות</a></li>
+                <li><a href="#" class="nav-link" data-section="reviews">המלצות</a></li>
+                <li><a href="#" class="nav-link" data-section="services">שירותים</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="content-section active">
+                <h2>לוח בקרה</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">📅</div>
+                        <div class="stat-info">
+                            <div class="stat-number" id="statPendingAppointments">0</div>
+                            <div class="stat-label">תורים ממתינים</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📆</div>
+                        <div class="stat-info">
+                            <div class="stat-number" id="statTodayAppointments">0</div>
+                            <div class="stat-label">תורים היום</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-info">
+                            <div class="stat-number" id="statTotalCustomers">0</div>
+                            <div class="stat-label">לקוחות רשומים</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-info">
+                            <div class="stat-number" id="statPendingReviews">0</div>
+                            <div class="stat-label">המלצות לאישור</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <h3>תורים אחרונים</h3>
+                        <div id="recentAppointments" class="recent-list"></div>
+                    </div>
+                    <div class="dashboard-card">
+                        <h3>לקוחות חדשים</h3>
+                        <div id="recentCustomers" class="recent-list"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Appointments Section -->
+            <section id="appointments" class="content-section">
+                <h2>ניהול תורים</h2>
+                <div class="filters">
+                    <input type="date" id="filterDate" class="filter-input">
+                    <select id="filterStatus" class="filter-input">
+                        <option value="">כל הסטטוסים</option>
+                        <option value="pending">ממתין</option>
+                        <option value="confirmed">מאושר</option>
+                        <option value="completed">הושלם</option>
+                        <option value="cancelled">בוטל</option>
+                    </select>
+                    <button id="applyFilters" class="btn">סנן</button>
+                    <button id="clearFilters" class="btn btn-secondary">נקה</button>
+                </div>
+                <div id="appointmentsList" class="data-table"></div>
+            </section>
+
+            <!-- Customers Section -->
+            <section id="customers" class="content-section">
+                <h2>ניהול לקוחות</h2>
+                <div id="customersList" class="data-table"></div>
+            </section>
+
+            <!-- Reviews Section -->
+            <section id="reviews" class="content-section">
+                <h2>ניהול המלצות</h2>
+                <div id="reviewsList" class="data-table"></div>
+            </section>
+
+            <!-- Services Section -->
+            <section id="services" class="content-section">
+                <h2>ניהול שירותים</h2>
+                <div id="servicesList" class="data-table"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="admin-script.js"></script>
+</body>
+</html>
