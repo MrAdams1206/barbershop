@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מספרת Sharp Cuts - תספורות מקצועיות במרכז העיר</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="מספרת Sharp Cuts - תספורות וגילוח מקצועי במרכז העיר. למעלה מ-15 שנות ניסיון. שירות איכותי, אווירה נעימה ומחירים הוגנים. קבע תור עכשיו!">
+    <meta name="keywords" content="מספרה, תספורת, גילוח, עיצוב זקן, ספר, מרכז העיר, Sharp Cuts">
+    <meta name="author" content="Sharp Cuts Barbershop">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.sharpcuts.co.il/">
+    <meta property="og:title" content="מספרת Sharp Cuts - תספורות מקצועיות במרכז העיר">
+    <meta property="og:description" content="מספרת Sharp Cuts - תספורות וגילוח מקצועי. למעלה מ-15 שנות ניסיון. קבע תור עכשיו!">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1200">
+    <meta property="og:locale" content="he_IL">
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="מספרת Sharp Cuts - תספורות מקצועיות">
+    <meta name="twitter:description" content="תספורות וגילוח מקצועי במרכז העיר. 15+ שנות ניסיון">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1200">
+
+    <!-- Favicon and Preconnect -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;700&family=Varela+Round&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- PWA Support -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#d4af37">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Sharp Cuts">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Sharp Cuts</div>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#services">שירותים</a></li>
+                <li><a href="#club">מועדון VIP</a></li>
+                <li><a href="#about">אודות</a></li>
+                <li><a href="#gallery">גלריה</a></li>
+                <li><a href="#before-after">לפני ואחרי</a></li>
+                <li><a href="#testimonials">המלצות</a></li>
+                <li><a href="#contact">צור קשר</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>מספרת Sharp Cuts</h1>
+            <p class="tagline">תיראה חד. תרגיש חד.</p>
+            <div class="hero-cta">
+                <a href="#booking" class="btn">קבע תור</a>
+                <a href="tel:+972506777626" class="btn btn-phone">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    התקשר עכשיו
+                </a>
+            </div>
+        </div>
+    </header>
+    <section id="services" class="services">
+        <div class="container">
+            <h2>השירותים שלנו</h2>
+
+            <!-- Women's Services -->
+            <h3 class="service-category">שירותי נשים</h3>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>צבע שורש</h3>
+                    <p class="price">₪450</p>
+                    <p>צביעת שורשים מקצועית</p>
+                    <a href="#gallery-root-color" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>גוונים</h3>
+                    <p class="price">₪650</p>
+                    <p>צביעת גוונים מלאה</p>
+                    <a href="#gallery-highlights" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>גוונים אומברה</h3>
+                    <p class="price">₪870</p>
+                    <p>אפקט אומברה מקצועי</p>
+                    <a href="#gallery-ombre" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>גזירת אורך קו ישר</h3>
+                    <p class="price">₪120</p>
+                    <p>גזירת קצוות קו ישר</p>
+                    <a href="#gallery-straight-cut" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>דירוג קל</h3>
+                    <p class="price">₪170</p>
+                    <p>דירוג שיער קליל</p>
+                    <a href="#gallery-layering" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>קרה קלאסי</h3>
+                    <p class="price">₪380</p>
+                    <p>החלקת שיער קרטין קלאסית</p>
+                    <a href="#gallery-keratin" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>פן רגיל</h3>
+                    <p class="price">₪250</p>
+                    <p>פן שיער רגיל</p>
+                    <a href="#gallery-blowdry" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>פן תסרוקות</h3>
+                    <p class="price">₪600</p>
+                    <p>פן מקצועי לאירועים</p>
+                    <a href="#gallery-styling" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+            </div>
+
+            <!-- Men's Services -->
+            <h3 class="service-category">שירותי גברים</h3>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>תספורת</h3>
+                    <p class="price">₪50</p>
+                    <p>תספורת קלאסית מותאמת לסגנון שלך</p>
+                    <a href="#gallery-haircut" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>תספורת ילדים</h3>
+                    <p class="price">₪130</p>
+                    <p>תספורת מקצועית לילדים באווירה נעימה</p>
+                    <a href="#gallery-kids" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>עיצוב זקן</h3>
+                    <p class="price">₪35</p>
+                    <p>קווים חדים וקצוות נקיים</p>
+                    <a href="#gallery-beard" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>תספורת + זקן</h3>
+                    <p class="price">₪75</p>
+                    <p>חבילת טיפוח מלאה</p>
+                    <a href="#gallery-haircut-beard" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+                <div class="service-card">
+                    <h3>גילוח עם מגבת חמה</h3>
+                    <p class="price">₪120</p>
+                    <p>חוויית גילוח מסורתית בסכין גילוח</p>
+                    <a href="#gallery-hot-towel" class="service-gallery-btn">צפה בדוגמאות</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <div class="container">
+            <h2>אודותינו</h2>
+            <p>במספרת Sharp Cuts, אנחנו יותר מסתם מספרה – אנחנו יעד לג'נטלמן המודרני. עם למעלה מ-15 שנות ניסיון, הספרים המיומנים שלנו משלבים טכניקות מסורתיות עם סגנונות עכשוויים כדי לספק את התספורת המושלמת בכל פעם. היכנס לכיסא שלנו וצא במיטבך.</p>
+        </div>
+    </section>
+
+    <!-- Club Registration Section -->
+    <section id="club" class="club-section">
+        <div class="container">
+            <h2>הצטרפו למועדון VIP</h2>
+            <p class="club-intro">הצטרפו למועדון הלקוחות המיוחד שלנו ותהנו מהטבות בלעדיות, הנחות מיוחדות ועדכונים על מבצעים!</p>
+
+            <div class="club-benefits">
+                <h3>מה תקבלו כחברי מועדון?</h3>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <span class="benefit-icon">🎁</span>
+                        <h4>הנחות מיוחדות</h4>
+                        <p>הנחות בלעדיות לחברי מועדון על כל השירותים</p>
+                    </div>
+                    <div class="benefit-card">
+                        <span class="benefit-icon">⭐</span>
+                        <h4>טיפול VIP</h4>
+                        <p>עדיפות בתורים וטיפול מועדף</p>
+                    </div>
+                    <div class="benefit-card">
+                        <span class="benefit-icon">🎉</span>
+                        <h4>מבצעים בלעדיים</h4>
+                        <p>גישה ראשונה למבצעים ואירועים מיוחדים</p>
+                    </div>
+                    <div class="benefit-card">
+                        <span class="benefit-icon">🎂</span>
+                        <h4>הפתעת יום הולדת</h4>
+                        <p>הנחה מיוחדת ביום ההולדת שלכם</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="club-form" id="clubForm">
+                <h3>טופס הרשמה למועדון</h3>
+                <div class="membership-fee-notice">
+                    <span class="fee-icon">💳</span>
+                    <div class="fee-details">
+                        <strong>דמי הצטרפות חד-פעמיים:</strong>
+                        <span class="fee-amount">₪250</span>
+                    </div>
+                    <p class="fee-note">לאחר מילוי הטופס, תקבל הוראות תשלום ב-WhatsApp</p>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="clubFirstName">שם פרטי *</label>
+                        <input type="text" id="clubFirstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="clubLastName">שם משפחה *</label>
+                        <input type="text" id="clubLastName" name="lastName" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="clubPhone">טלפון נייד *</label>
+                        <input type="tel" id="clubPhone" name="phone" placeholder="050-123-4567" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="clubEmail">אימייל *</label>
+                        <input type="email" id="clubEmail" name="email" placeholder="example@email.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="clubBirthday">תאריך לידה (לקבלת הטבת יום הולדת)</label>
+                        <input type="date" id="clubBirthday" name="birthday">
+                    </div>
+                    <div class="form-group">
+                        <label for="clubGender">מין</label>
+                        <select id="clubGender" name="gender">
+                            <option value="">בחר</option>
+                            <option value="male">גבר</option>
+                            <option value="female">אישה</option>
+                            <option value="other">אחר</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="clubPreferences">העדפות והערות (אופציונלי)</label>
+                    <textarea id="clubPreferences" name="preferences" rows="3" placeholder="ספר לנו על העדפות השירותים שלך, סגנון תספורת מועדף, וכו'..."></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="clubSMS" name="smsUpdates" checked>
+                        <span>אני מעוניין/ת לקבל עדכונים ומבצעים ב-SMS</span>
+                    </label>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="clubEmail2" name="emailUpdates" checked>
+                        <span>אני מעוניין/ת לקבל עדכונים ומבצעים באימייל</span>
+                    </label>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="clubTerms" name="terms" required>
+                        <span>אני מאשר/ת את <a href="#" class="terms-link">תנאי השימוש</a> ו<a href="#" class="terms-link">מדיניות הפרטיות</a> *</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-club">הצטרף למועדון עכשיו</button>
+                <p class="form-message" id="clubFormMessage"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Service-Specific Galleries -->
+    <!-- Women's Services Galleries -->
+    <section id="gallery-root-color" class="gallery service-gallery">
+        <div class="container">
+            <h2>צבע שורש - דוגמאות</h2>
+            <p class="gallery-description">צפו בעבודות הצביעה המקצועיות שלנו</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=400" alt="צבע שורש 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400" alt="צבע שורש 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400" alt="צבע שורש 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-highlights" class="gallery service-gallery">
+        <div class="container">
+            <h2>גוונים - דוגמאות</h2>
+            <p class="gallery-description">גוונים מקצועיים לשיער מושלם</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=400" alt="גוונים 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=400" alt="גוונים 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=400" alt="גוונים 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-ombre" class="gallery service-gallery">
+        <div class="container">
+            <h2>גוונים אומברה - דוגמאות</h2>
+            <p class="gallery-description">אפקטים של אומברה מדהימים</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=400" alt="אומברה 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1595475884562-073c30d45670?w=400" alt="אומברה 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=400" alt="אומברה 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-straight-cut" class="gallery service-gallery">
+        <div class="container">
+            <h2>גזירת אורך קו ישר - דוגמאות</h2>
+            <p class="gallery-description">קו ישר מושלם לכל אורך</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400" alt="קו ישר 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?w=400" alt="קו ישר 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=400" alt="קו ישר 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-layering" class="gallery service-gallery">
+        <div class="container">
+            <h2>דירוג קל - דוגמאות</h2>
+            <p class="gallery-description">דירוג מקצועי לנפח ותנועה</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1497842812654-d6ba729f3a3b?w=400" alt="דירוג 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400" alt="דירוג 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400" alt="דירוג 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-keratin" class="gallery service-gallery">
+        <div class="container">
+            <h2>קרה קלאסי - דוגמאות</h2>
+            <p class="gallery-description">החלקת קרטין לשיער חלק ומבריק</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1620032537087-c4c2e8035a3d?w=400" alt="קרטין 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?w=400" alt="קרטין 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1583279189775-31ac4917ed0c?w=400" alt="קרטין 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-blowdry" class="gallery service-gallery">
+        <div class="container">
+            <h2>פן רגיל - דוגמאות</h2>
+            <p class="gallery-description">פן מקצועי לכל סוגי השיער</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1495645838940-2b28885c7c96?w=400" alt="פן 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1544752531-d6a14a47b8bf?w=400" alt="פן 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1522337094846-8a818192de1f?w=400" alt="פן 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-styling" class="gallery service-gallery">
+        <div class="container">
+            <h2>פן תסרוקות - דוגמאות</h2>
+            <p class="gallery-description">תסרוקות מרהיבות לאירועים מיוחדים</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=400" alt="תסרוקת 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=400" alt="תסרוקת 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400" alt="תסרוקת 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <!-- Men's Services Galleries -->
+    <section id="gallery-haircut" class="gallery service-gallery">
+        <div class="container">
+            <h2>תספורת - דוגמאות</h2>
+            <p class="gallery-description">תספורות קלאסיות ומודרניות</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400" alt="תספורת גברים 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=400" alt="תספורת גברים 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=400" alt="תספורת גברים 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-kids" class="gallery service-gallery">
+        <div class="container">
+            <h2>תספורת ילדים - דוגמאות</h2>
+            <p class="gallery-description">תספורות מקצועיות לילדים באווירה נעימה</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=400" alt="תספורת ילדים 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1626534104743-9f0b98dcbe7a?w=400" alt="תספורת ילדים 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=400" alt="תספורת ילדים 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-beard" class="gallery service-gallery">
+        <div class="container">
+            <h2>עיצוב זקן - דוגמאות</h2>
+            <p class="gallery-description">עיצוב זקן מקצועי עם קווים חדים</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=400" alt="עיצוב זקן 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=400" alt="עיצוב זקן 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1590540179852-96ef5f8b99e4?w=400" alt="עיצוב זקן 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-haircut-beard" class="gallery service-gallery">
+        <div class="container">
+            <h2>תספורת + זקן - דוגמאות</h2>
+            <p class="gallery-description">חבילה מלאה - תספורת ועיצוב זקן</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=400" alt="תספורת וזקן 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1590540179852-96ef5f8b99e4?w=400" alt="תספורת וזקן 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=400" alt="תספורת וזקן 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery-hot-towel" class="gallery service-gallery">
+        <div class="container">
+            <h2>גילוח עם מגבת חמה - דוגמאות</h2>
+            <p class="gallery-description">גילוח מסורתי עם מגבת חמה</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400" alt="גילוח מגבת חמה 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=400" alt="גילוח מגבת חמה 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=400" alt="גילוח מגבת חמה 3" loading="lazy">
+            </div>
+            <a href="#services" class="back-to-services">חזרה לשירותים</a>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>העבודות שלנו</h2>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400" alt="תספורת קלאסית - תמונת גלריה 1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=400" alt="עיצוב שיער מודרני - תמונת גלריה 2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=400" alt="תספורת וזקן מקצועית - תמונת גלריה 3" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=400" alt="גילוח מסורתי - תמונת גלריה 4" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=400" alt="תספורת צעירה - תמונת גלריה 5" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1626534104743-9f0b98dcbe7a?w=400" alt="עבודת ספר מקצועית - תמונת גלריה 6" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Gallery Section -->
+    <section id="before-after" class="before-after-section">
+        <div class="container">
+            <h2>התמורה שלנו - לפני ואחרי</h2>
+            <p class="section-description">צפו בתוצאות המרשימות של העבודות שלנו - התמורה מדברת בעד עצמה</p>
+
+            <div class="before-after-grid">
+                <!-- Comparison 1 - Men's Haircut -->
+                <div class="comparison-container">
+                    <div class="comparison-title">תספורת גברים מודרנית</div>
+                    <div class="image-comparison">
+                        <div class="comparison-image before-image">
+                            <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=600&h=600&fit=crop" alt="לפני תספורת">
+                            <span class="image-label">לפני</span>
+                        </div>
+                        <div class="comparison-slider"></div>
+                        <div class="comparison-image after-image">
+                            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=600&fit=crop" alt="אחרי תספורת">
+                            <span class="image-label">אחרי</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparison 2 - Women's Color -->
+                <div class="comparison-container">
+                    <div class="comparison-title">צביעת שיער נשים</div>
+                    <div class="image-comparison">
+                        <div class="comparison-image before-image">
+                            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=600&h=600&fit=crop" alt="לפני צביעה">
+                            <span class="image-label">לפני</span>
+                        </div>
+                        <div class="comparison-slider"></div>
+                        <div class="comparison-image after-image">
+                            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&h=600&fit=crop" alt="אחרי צביעה">
+                            <span class="image-label">אחרי</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparison 3 - Beard Styling -->
+                <div class="comparison-container">
+                    <div class="comparison-title">עיצוב זקן</div>
+                    <div class="image-comparison">
+                        <div class="comparison-image before-image">
+                            <img src="https://images.unsplash.com/photo-1590540179852-96ef5f8b99e4?w=600&h=600&fit=crop" alt="לפני עיצוב זקן">
+                            <span class="image-label">לפני</span>
+                        </div>
+                        <div class="comparison-slider"></div>
+                        <div class="comparison-image after-image">
+                            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600&h=600&fit=crop" alt="אחרי עיצוב זקן">
+                            <span class="image-label">אחרי</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparison 4 - Women's Highlights -->
+                <div class="comparison-container">
+                    <div class="comparison-title">גוונים ואומברה</div>
+                    <div class="image-comparison">
+                        <div class="comparison-image before-image">
+                            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&h=600&fit=crop" alt="לפני גוונים">
+                            <span class="image-label">לפני</span>
+                        </div>
+                        <div class="comparison-slider"></div>
+                        <div class="comparison-image after-image">
+                            <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=600&h=600&fit=crop" alt="אחרי גוונים">
+                            <span class="image-label">אחרי</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>מה הלקוחות שלנו אומרים</h2>
+            <div class="testimonials-grid" id="testimonialsContainer">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"תספורת מעולה! הספר מקצועי ומקשיב למה שאתה רוצה. אחזור בהחלט."</p>
+                    <p class="testimonial-author">- יוסי כהן</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"האווירה מדהימה, השירות מעולה, והתוצאה מושלמת. ממליץ בחום!"</p>
+                    <p class="testimonial-author">- דני לוי</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"הגעתי לראשונה ויצאתי מרוצה מאוד. הספר ממש יודע מה הוא עושה!"</p>
+                    <p class="testimonial-author">- אבי מזרחי</p>
+                </div>
+            </div>
+
+            <div class="review-form-section">
+                <h3>השאר המלצה</h3>
+                <form class="review-form" id="reviewForm">
+                    <div class="form-group">
+                        <label for="reviewPhone">מספר טלפון (ללקוחות רשומים)</label>
+                        <input type="tel" id="reviewPhone" placeholder="050-123-4567" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reviewRating">דירוג</label>
+                        <div class="star-rating">
+                            <input type="radio" name="rating" value="5" id="star5" required>
+                            <label for="star5">★</label>
+                            <input type="radio" name="rating" value="4" id="star4">
+                            <label for="star4">★</label>
+                            <input type="radio" name="rating" value="3" id="star3">
+                            <label for="star3">★</label>
+                            <input type="radio" name="rating" value="2" id="star2">
+                            <label for="star2">★</label>
+                            <input type="radio" name="rating" value="1" id="star1">
+                            <label for="star1">★</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reviewComment">המלצה</label>
+                        <textarea id="reviewComment" rows="4" placeholder="ספר לנו על החוויה שלך..."></textarea>
+                    </div>
+                    <button type="submit" class="btn">שלח המלצה</button>
+                    <p class="form-message" id="reviewMessage"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">לקוחות מרוצים</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">שנות ניסיון</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="3">0</div>
+                    <div class="stat-label">ספרים מקצועיים</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">תספורות בשנה</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hours" class="hours">
+        <div class="container">
+            <h2>שעות פעילות ומיקום</h2>
+            <div class="hours-content">
+                <div class="hours-info">
+                    <h3>שעות פעילות</h3>
+                    <p>ראשון - חמישי: 9:00 - 19:00</p>
+                    <p>שישי: 9:00 - 17:00</p>
+                    <p>שבת: סגור</p>
+                </div>
+                <div class="location-info">
+                    <h3>מיקום</h3>
+                    <p>רחוב הראשי 123</p>
+                    <p>מרכז העיר</p>
+                    <p>טלפון: <a href="tel:+972506777626" class="phone-link">050-123-4567</a></p>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3380.6207287746647!2d34.77419431516891!3d32.06605598119051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151d4ca6193b7c1f%3A0xc1fb72a4c0864668!2z15jXnCDXkNeR15nXkSwg15TXqNeQ16nXldef!5e0!3m2!1siw!2sil!4v1234567890123!5m2!1siw!2sil"
+                    width="100%"
+                    height="400"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="מיקום מספרת Sharp Cuts במפה">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2>קביעת תור</h2>
+            <form class="booking-form" id="bookingForm" aria-label="טופס קביעת תור">
+                <div class="form-group">
+                    <label for="name" class="visually-hidden">שם מלא</label>
+                    <input type="text" id="name" name="name" placeholder="שם מלא" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="phone" class="visually-hidden">טלפון</label>
+                    <input type="tel" id="phone" name="phone" placeholder="טלפון (050-123-4567)" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="email" class="visually-hidden">אימייל (אופציונלי)</label>
+                    <input type="email" id="email" name="email" placeholder="אימייל (אופציונלי)">
+                </div>
+                <div class="form-group">
+                    <label for="date" class="visually-hidden">תאריך התור</label>
+                    <input type="date" id="date" name="date" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="time" class="visually-hidden">שעת התור</label>
+                    <select id="time" name="time" required aria-required="true" disabled>
+                        <option value="">בחר תאריך תחילה</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="service" class="visually-hidden">סוג השירות</label>
+                    <select id="service" name="service" required aria-required="true">
+                        <option value="">בחר שירות</option>
+                        <optgroup label="שירותי גברים">
+                            <option value="1">תספורת - ₪50</option>
+                            <option value="2">עיצוב זקן - ₪35</option>
+                            <option value="3">תספורת + זקן - ₪75</option>
+                            <option value="4">גילוח עם מגבת חמה - ₪120</option>
+                            <option value="5">תספורת ילדים - ₪130</option>
+                        </optgroup>
+                        <optgroup label="שירותי נשים">
+                            <option value="6">צבע שורש - ₪450</option>
+                            <option value="7">גוונים - ₪650</option>
+                            <option value="8">גוונים אומברה - ₪870</option>
+                            <option value="9">גזירת אורך קו ישר - ₪120</option>
+                            <option value="10">דירוג קל - ₪170</option>
+                            <option value="11">קרה קלאסי - ₪380</option>
+                            <option value="12">פן רגיל - ₪250</option>
+                            <option value="13">פן תסרוקות - ₪600</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <button type="submit" class="btn">שלח בקשה</button>
+                <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <h2>קבע את התור שלך</h2>
+            <p>התקשר אלינו בטלפון 050-123-4567 או היכנס בכל זמן במהלך שעות הפעילות</p>
+
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+                    </svg>
+                </a>
+                <a href="https://wa.me/050123567" target="_blank" aria-label="WhatsApp">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+                    </svg>
+                </a>
+                <a href="https://tiktok.com" target="_blank" aria-label="TikTok">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                    </svg>
+                </a>
+            </div>
+
+            <p class="copyright">&copy; 2025 מספרת Sharp Cuts. כל הזכויות שמורות.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <span class="lightbox-prev">&#10094;</span>
+        <span class="lightbox-next">&#10095;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/050123456" class="whatsapp-btn" target="_blank" aria-label="WhatsApp">
+        <svg viewBox="0 0 32 32" width="32" height="32">
+            <path fill="currentColor" d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-5.252 1.408 1.417-5.268-0.321-0.527c-1.321-2.166-2.019-4.653-2.019-7.198 0-7.168 5.832-13 13-13s13 5.832 13 13-5.832 13-13 13zM23.613 19.548c-0.411-0.201-2.421-1.195-2.796-1.331s-0.647-0.201-0.921 0.201c-0.274 0.403-1.06 1.331-1.3 1.605s-0.478 0.302-0.889 0.101c-0.411-0.201-1.735-0.64-3.304-2.037-1.221-1.089-2.046-2.434-2.286-2.845s-0.025-0.619 0.176-0.82c0.181-0.181 0.411-0.478 0.617-0.719 0.206-0.241 0.274-0.403 0.411-0.671 0.137-0.268 0.069-0.509-0.035-0.719s-0.921-2.217-1.263-3.037c-0.335-0.799-0.675-0.691-0.921-0.704-0.238-0.012-0.511-0.015-0.784-0.015s-0.716 0.101-1.091 0.509c-0.375 0.408-1.431 1.398-1.431 3.41s1.465 3.955 1.671 4.223c0.206 0.268 2.906 4.439 7.040 6.222 0.983 0.424 1.751 0.678 2.35 0.867 0.99 0.313 1.891 0.269 2.603 0.163 0.794-0.118 2.421-0.989 2.761-1.943s0.342-1.773 0.239-1.943c-0.103-0.17-0.377-0.272-0.788-0.473z"/>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
